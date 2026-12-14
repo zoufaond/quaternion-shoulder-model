@@ -283,7 +283,7 @@ def objective_traj_eul(num_coords,interval_value,GH_seq = 'YZY'):
     return obj_np,obj_jac_np, obj_SC_np, obj_jac_SC_np
 
 
-def polynomials_quat(model_struct,q,u,derive,muscles_reduced,RC_lim, calibrated_params = None):
+def polynomials_quat(model_struct,q,u,derive,RC_lim, muscles_reduced = [], calibrated_params = None):
     """
     Calculates muscle-tendon forces, moment arms, and torques for a shoulder musculoskeletal model using quaternion-based kinematics and polynomial approximations for wrapped muscles.
 
